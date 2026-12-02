@@ -10,7 +10,7 @@ This Day 1 room introduced the basics of operating systems, user accounts, group
 
 ### Operating systems
 
-An operating system (OS) is system software that sits between users, applications, and computer hardware. When we open a program, save a file, or connect a device, the OS coordinates the request and communicates with the appropriate hardware through device drivers.
+An operating system (OS) is system software that sits between users, applications and computer hardware. When we open a program, save a file or connect a device the OS coordinates the request and communicates with the appropriate hardware through device drivers.
 
 An OS is responsible for areas such as:
 
@@ -21,11 +21,11 @@ An OS is responsible for areas such as:
 - User and access management
 - Security controls
 
-Common operating systems include Windows and macOS. Linux is technically a kernel; distributions such as Ubuntu, Kali Linux, and Parrot OS combine the Linux kernel with additional software to provide a complete operating system.
+Common operating systems include Windows and macOS. Linux is technically a kernel; distributions such as Ubuntu, Kali Linux and Parrot OS combine the Linux kernel with additional software to provide a complete operating system.
 
 ### User accounts
 
-A user account is an identity that an operating system uses to recognize an individual user. It is similar to an employee ID badge in an organization: it identifies a person and helps determine which resources they can access.
+A user account is an identity that an operating system uses to recognize an individual user. It is similar to an employee ID badge in an organization. It identifies a person and helps determine which resources they can access.
 
 User accounts commonly include:
 
@@ -44,7 +44,7 @@ Different accounts have different levels of access:
 | Account type | Typical capabilities |
 | --- | --- |
 | Standard user | Use applications and manage permitted personal files and settings. |
-| Administrator | Perform administrative actions, such as installing software, changing system settings, and managing accounts. |
+| Administrator | Perform administrative actions, such as installing software, changing system settings and managing accounts. |
 | Guest | Receive limited access according to the system or organization policy. |
 
 Administrative access should be granted carefully. The principle of least privilege means giving an account only the permissions needed for its intended work.
@@ -68,7 +68,7 @@ On Windows, **Local Users and Groups** can be opened with:
 lusrmgr.msc
 ```
 
-This tool can be used to manage local accounts, groups, and group membership. Its availability depends on the Windows edition.
+This tool can be used to manage local accounts, groups and group membership. Its availability depends on the Windows edition.
 
 On Linux, account and group information is commonly stored in files under `/etc/`:
 
@@ -94,7 +94,7 @@ Some useful Linux commands are:
 
 ### Event logging
 
-Event Viewer is a useful Windows administration and investigation tool. It records important system activity, much like a machine diary. Security events can include successful or failed logons, account creation, and account changes.
+Event Viewer is a useful Windows administration and investigation tool. It records important system activity, much like a machine diary. Security events can include successful or failed logons, account creation and account changes.
 
 Two event IDs introduced in this room were:
 
