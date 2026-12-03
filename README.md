@@ -43,8 +43,9 @@ That is where we come in.
 
 | Day | Status | Notes |
 | --- | --- | --- |
-| Day 01 | ✅ Completed | Who's Home |
-| Days 02–24 | ⏳ Upcoming | To be added as I progress |
+| Day 01 | ✅ Completed | [Who's Home](./Day-01-Who's-Home/) |
+| Day 02 | ✅ Completed | [Key Under the Mat](./Day-02-Key-Under-the-Mat/) |
+| Days 03–24 | ⏳ Upcoming | To be added as I progress |
 
 ## How to join
 
