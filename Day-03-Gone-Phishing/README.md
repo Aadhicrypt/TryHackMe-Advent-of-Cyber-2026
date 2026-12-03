@@ -88,7 +88,7 @@ If you entered a password or other information, change the affected password thr
 
 Put your phishing awareness skills into practice with six fictional email scenarios. Each one includes learner questions and a separate answer key.
 
-[Can You Spot the Phish? – Test Your Email Security Awareness](./phishing-awareness-exercise.md)
+[Can You Spot the Phish? – Test Your Email Security Awareness](../phishing-awareness-exercise.md)
 
 ## Key takeaways
 
