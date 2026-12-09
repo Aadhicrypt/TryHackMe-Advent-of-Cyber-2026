@@ -46,7 +46,12 @@ That is where we come in.
 | Day 01 | ✅ Completed | [Who's Home](./Day-01-Whos-Home/) |
 | Day 02 | ✅ Completed | [Key Under the Mat](./Day-02-Key-Under-the-Mat/) |
 | Day 03 | ✅ Completed | [Gone Phishing](./Day-03-Gone-Phishing/) |
-| Days 04–24 | ⏳ Upcoming | To be added as I progress |
+| Day 04 | ✅ Completed | [Home Alone](./Day-04-Home-Alone/) |
+| Day 05 | ✅ Completed | [Open House](./Day-05-Open-House/) |
+| Day 06 | ✅ Completed | [hLLM Alone](./Day-06-hLLM-Alone/) |
+| Day 07 | ✅ Completed | [Home (Page) Alone](./Day-07-Home-Page-Alone/) |
+| Day 08 | ✅ Completed | [Behind Every Door](./Day-08-Behind-Every-Door/) |
+| Days 09–24 | ⏳ Upcoming | To be added as I progress |
 
 ## How to join
 
