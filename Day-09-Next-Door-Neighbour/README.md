@@ -133,6 +133,4 @@ A user may access an invoice only when the server confirms that the invoice belo
 ## References
 
 - [TryHackMe — Next Door Neighbour](https://tryhackme.com/room/idor-aoc2026-n8fbmwsa5v)
-- [Day 9 walkthrough video](https://www.youtube.com/watch?v=XHtR67Cywmg)
 - [OWASP — Insecure Direct Object Reference Prevention Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Insecure_Direct_Object_Reference_Prevention_Cheat_Sheet.html)
-- [OWASP API Security Top 10 — Broken Object Level Authorization](https://owasp.org/API-Security/editions/2023/en/0xa1-broken-object-level-authorization/)
