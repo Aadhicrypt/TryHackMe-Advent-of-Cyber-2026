@@ -122,6 +122,5 @@ cursor.execute(query, (search_term,))
 ## References
 
 - [TryHackMe — Let Myself In](https://tryhackme.com/room/sqli-aoc2026-doaxahxvpp)
-- [Day 10 walkthrough video](https://www.youtube.com/watch?v=3MGOYwiQnTs)
 - [OWASP — SQL Injection Prevention Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html)
 - [OWASP Top 10 — Injection](https://owasp.org/Top10/A05_2025-Injection/)
