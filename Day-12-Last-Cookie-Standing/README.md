@@ -129,7 +129,6 @@ Answer these questions:
 ## References
 
 - [TryHackMe — Day 12 room](https://tryhackme.com/room/raceconditions-aoc2026-k7m4qz9x2p)
-- [Day 12 video walkthrough](https://youtu.be/eZ0w-KBNv8E?si=UEX-82UWll4ZAKGh)
 - [MITRE CWE-362 — Race Condition](https://cwe.mitre.org/data/definitions/362.html)
 - [MITRE CWE-367 — TOCTOU Race Condition](https://cwe.mitre.org/data/definitions/367.html)
 - [OWASP — Business Logic Security Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Business_Logic_Security_Cheat_Sheet.html)
