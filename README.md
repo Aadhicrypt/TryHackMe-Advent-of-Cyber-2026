@@ -51,7 +51,20 @@ That is where we come in.
 | Day 06 | ✅ Completed | [hLLM Alone](./Day-06-hLLM-Alone/) |
 | Day 07 | ✅ Completed | [Home (Page) Alone](./Day-07-Home-Page-Alone/) |
 | Day 08 | ✅ Completed | [Behind Every Door](./Day-08-Behind-Every-Door/) |
-| Days 09–24 | ⏳ Upcoming | To be added as I progress |
+| Day 09 | ✅ Completed | [Next Door Neighbour](./Day-09-Next-Door-Neighbour/) |
+| Day 10 | ✅ Completed | [Let Myself In](./Day-10-Let-Myself-In/) |
+| Day 11 | ✅ Completed | [Say the Magic Words](./Day-11-Say-the-Magic-Words/) |
+| Day 12 | ✅ Completed | [Last Cookie Standing](./Day-12-Last-Cookie-Standing/) |
+| Day 13 | ✅ Completed | [Neighbourhood Watch](./Day-13-Neighbourhood-Watch/) |
+| Day 14 | ✅ Completed | [The Pickpocket](./Day-14-The-Pickpocket/) |
+| Day 15 | ✅ Completed | [Who Turned Out the Lights?](./Day-15-Who-Turned-Out-the-Lights/) |
+| Day 16 | ✅ Completed | [Footprints in the Snow](./Day-16-Footprints-in-the-Snow/) |
+| Day 17 | ✅ Completed | [Unwrap the Evidence](./Day-17-Unwrap-the-Evidence/) |
+| Day 18 | ✅ Completed | [Homemade](./Day-18-Homemade/) |
+| Day 19 | ✅ Completed | [Battle Plan](./Day-19-Battle-Plan/) |
+| Day 20 | ✅ Completed | [Casing the Joint](./Day-20-Casing-the-Joint/) |
+| Day 21 | ✅ Completed | [Top of the Stairs](./Day-21-Top-of-the-Stairs/) |
+| Days 22–24 | ⏳ Upcoming | To be added as I progress |
 
 ## How to join
 
